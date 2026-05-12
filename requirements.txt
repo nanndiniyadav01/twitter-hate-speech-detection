@@ -1,0 +1,22 @@
+# Data Manipulation
+pandas
+numpy
+
+# Visualization
+matplotlib
+seaborn
+wordcloud
+
+# Natural Language Processing
+nltk
+unidecode
+
+# Machine Learning
+scikit-learn
+xgboost
+
+# Deep Learning & Transformers
+torch
+transformers
+datasets
+accelerate
